@@ -13,20 +13,6 @@
 <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="24" />
 
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4FD1C5&center=true&vCenter=true&width=520&lines=Hello+there;I+break+things%2C+then+fix+them;GLPI+dev+by+day;Side+projects+by+night" alt="Typing SVG" />
-
-<br/>
-
-<img src="./game.gif" alt="Space shooter game made from my contributions" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=4FD1C5&center=true&vCenter=true&width=520&lines=My+contributions+are+under+attack...;Every+commit+is+a+new+enemy;Game+over%3F+Never.+Insert+coin." alt="Typing SVG" />
-
-</div>
-
 </div>
 
 <br/>
